@@ -1,2 +1,5 @@
 const message = await fetch("/welcome-message")
-document.querySelector("#welcomeMessage").innerText = await message.text()
+const welcomeEl = document.querySelector("#welcomeMessage")
+
+welcomeEl.innerText = await message.text()
+welcomeEl.classList.add("welcome--in")

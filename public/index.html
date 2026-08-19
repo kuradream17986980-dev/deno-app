@@ -4,12 +4,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
     <title>ようこそ、jigインターンへ！</title>
-    <link rel="icon" href="data:image/x-icon;,">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./index.js"></script>
   </head>
   <body>
-    <!-- サーバーから返ってきた文字を表示する場所 -->
-    <h1 id="welcomeMessage"></h1>
+    <div class="stage">
+      <div class="constellation"></div>
+
+      <main class="card" role="main">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--tr" aria-hidden="true"></span>
+        <span class="corner corner--bl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+
+        <p class="eyebrow">J I G &nbsp;I N T E R N S H I P</p>
+
+        <div class="emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4 L38 26 L60 26 L41 39 L47 60 L32 47 L17 60 L23 39 L4 26 L26 26 Z"
+                  stroke="url(#goldline)" stroke-width="1.2" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="goldline" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#f6e6b4"/>
+                <stop offset="0.5" stop-color="#d4af37"/>
+                <stop offset="1" stop-color="#9c7a2b"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- サーバーから返ってきた文字を表示する場所 -->
+        <h1 id="welcomeMessage" class="welcome" aria-live="polite"></h1>
+
+        <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
+
+        <p class="subline">Crafted with distinction, powered by Deno.</p>
+      </main>
+
+      <p class="footnote">&copy; jig internship</p>
+    </div>
   </body>
 </html>
